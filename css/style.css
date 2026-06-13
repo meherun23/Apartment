@@ -6073,7 +6073,7 @@ header-style-seven .nav-toggler:hover{
 
 .project-block-two{
 	position: relative;
-	padding-left: 200px;
+	padding-left: 300px;
 	transition: all 300ms ease;
 }
 
@@ -6084,19 +6084,17 @@ header-style-seven .nav-toggler:hover{
 .project-block-two .image-box .image{
 	position: relative;
 	margin-bottom: 0;
-	width: 50%;      /* reduce width */
-    margin: 0 auto;  /* center */
+	width: 60%;
+	margin-left: 300px;
+    margin-right: 0;
 }
 
 .project-block-two .image-box .image img{
-    display: block;
-    width: 100%;
-    height: 600px;
-    object-fit: cover;
+	display: block;
+	width: 100%;
+	height: 600px;
+	object-fit: cover;
 }
-
-
-
 
 .project-block-two .info-box{
 	position: absolute;
@@ -6117,7 +6115,7 @@ header-style-seven .nav-toggler:hover{
 }
 
 .projects-carousel-two .active .project-block-two .info-box{
-	left: 18px;
+	left: 200px;
 	opacity: 1;
 	visibility: visible;
 	-webkit-transition-delay: 500ms;

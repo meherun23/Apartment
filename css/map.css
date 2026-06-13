@@ -1,6 +1,8 @@
-.accessibility-section{
-    padding: 80px 0;
-    background: #f8f8f8;
+
+.accessibility-section {
+    background-size: cover;
+    background-position: center 30%;
+   
 }
 
 .accessibility-wrapper{
@@ -52,7 +54,7 @@
 .location-header h3{
     font-size:16px;
     letter-spacing:3px;
-    color:#4b7070;
+    color:#FFA500;
 }
 
 .location-content{
@@ -67,8 +69,50 @@
 }
 
 .location-content p{
-    color:#777;
+    color:#ffffff;
     line-height:1.9;
+  
+}
+
+
+.location-item.active .location-content{
+    max-height: 200px;
+    margin-top: 20px;
+    opacity: 1 !important;
+}
+
+
+.process-section1{
+	position: relative;
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+	padding: 100px 0 20px;
+}
+
+.process-section1:before{
+	position: absolute;
+	left: 0;
+	top: 0;
+	height: 100%;
+	width: 100%;
+	background: #222222;
+	opacity: 0.85;
+	content: "";
+	z-index: 1;
+}
+
+.process-section1 .auto-container,
+.process-section1 .accessibility-wrapper,
+.process-section1 .locations-panel,
+.process-section1 .location-item,
+.process-section1 .location-content {
+	position: relative;
+	z-index: 2;
+}
+
+.process-section1 .sec-title{
+	margin-bottom: 90px;
 }
 
 /* RIGHT */
@@ -76,10 +120,13 @@
 .map-container{
     width:65%;
     position:relative;
+    margin-top: 40px; /* adjust value */
 }
 
 .map-container img{
     width:100%;
+    height: 400px; /* increase as needed */
+    object-fit: cover;
     display:block;
 }
 
@@ -111,26 +158,26 @@
 /* Marker positions */
 
 .marker-1{
-    top:32%;
+    top:12%;
     left:35%;
 }
 
 .marker-2{
-    top:52%;
+    top:32%;
     left:58%;
 }
 
 .marker-3{
-    top:64%;
+    top:54%;
     left:9%;
 }
 
 .marker-4{
-    top:71%;
+    top:51%;
     left:76%;
 }
 
 .marker-5{
-    top:82%;
+    top:62%;
     left:81%;
 }

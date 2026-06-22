@@ -181,3 +181,87 @@
     top:62%;
     left:81%;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =================================
+   ACCESSIBILITY SECTION - MOBILE/responsive adjustments
+   ================================= */
+
+@media (max-width: 768px) {
+
+    .process-section1 {
+        padding: 60px 0;
+    }
+
+    .process-section1 .sec-title {
+        margin-bottom: 40px;
+        text-align: center;
+    }
+
+    .accessibility-wrapper {
+        flex-direction: column;
+        width: 100%;
+        gap: 30px;
+    }
+
+    /* Locations Panel */
+    .locations-panel {
+        width: 100%;
+        height: auto;
+        overflow-y: visible;
+        padding-right: 0;
+        order: 2;
+    }
+
+    .location-item {
+        padding: 15px 0;
+    }
+
+    .location-header h3 {
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+
+    .location-content p {
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    /* Map */
+    .map-container {
+        width: 100%;
+        margin-top: 0;
+        order: 1;
+    }
+
+    .map-container img {
+        width: 100%;
+        height: auto;
+        min-height: 250px;
+        object-fit: cover;
+    }
+
+    /* Markers smaller */
+    .marker {
+        width: 14px;
+        height: 14px;
+    }
+
+    .marker::before {
+        inset: -4px;
+    }
+
+}
